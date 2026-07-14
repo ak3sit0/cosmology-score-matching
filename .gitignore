@@ -1,0 +1,29 @@
+# Entornos
+.venv/
+venv/
+__pycache__/
+*.pyc
+.vscode/
+.claude/
+
+# Jupyter
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Datos generados en runtime
+data/
+*.npy
+*.npz
+
+# Modelos grandes (mantener locales)
+*.keras
+*.h5
+
+# PDFs (mantener locales)
+*.pdf
+
+# Markdown files
+PLAN.md
+
+# SO
+.DS_Store

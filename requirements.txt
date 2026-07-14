@@ -1,0 +1,12 @@
+# Cosmología / simulación
+camb>=1.5
+
+# Deep learning
+tensorflow>=2.15
+keras>=3.0
+
+# Inferencia y visualización
+numpy>=1.24
+matplotlib>=3.7
+seaborn>=0.12
+corner>=2.2
